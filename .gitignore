@@ -90,3 +90,6 @@ Thumbs.db
 /Dockerfile.bench.v2.workbuddy/
 .workbuddy/
 参考项目/
+
+# memsearch 插件的本地记忆与索引状态（运行时产物，不提交）
+/app/.memsearch/
